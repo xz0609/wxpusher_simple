@@ -1,0 +1,16 @@
+{
+  "domain": "wxpusher_simple",
+  "name": "WxPusher Simple Push",
+  "codeowners": ["@xz0609"],
+  "config_flow": true,
+  "documentation": "https://wxpusher.zjiecode.com",
+  "iot_class": "cloud_push",
+  "issue_tracker": "https://github.com/xz0609/wxpusher_simple",
+  "requirements": [],
+  "version": "1.0.0",
+  "integration_type": "service",
+  "name_translations": {
+    "en": "WxPusher Simple Push",
+    "zh-Hans": "WxPusher 极简推送"
+  }
+}

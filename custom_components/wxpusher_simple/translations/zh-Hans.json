@@ -1,0 +1,93 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "WxPusher 极简推送",
+        "description": "请输入您的SPT（极简推送令牌）以启用消息通知。\n\n有2种方式获取SPT：\n1. 打开 WxPusher 应用，进入「我的」-「获取SPT」\n2. 扫描下方二维码获取您的SPT\n\n[获取SPT二维码]({spt_url})",
+        "data": {
+          "spt": "SPT 令牌",
+          "name": "名称"
+        },
+        "data_description": {
+          "spt": "您的极简推送令牌，以「SPT_」开头",
+          "name": "为此推送通知服务设置一个唯一名称"
+        }
+      },
+      "reauth_confirm": {
+        "title": "重新认证 WxPusher",
+        "description": "您的SPT令牌需要更新。请输入新的SPT令牌。\n\n[获取SPT二维码]({spt_url})",
+        "data": {
+          "spt": "SPT 令牌"
+        }
+      },
+      "init": {
+        "title": "配置 WxPusher 极简推送",
+        "description": "更新您的 WxPusher 配置。\n\n[获取SPT二维码]({spt_url})",
+        "data": {
+          "spt": "SPT 令牌",
+          "name": "名称"
+        },
+        "data_description": {
+          "spt": "您的极简推送令牌，以「SPT_」开头",
+          "name": "为此推送通知服务设置一个唯一名称"
+        }
+      }
+    },
+    "error": {
+      "no_spt": "请输入您的SPT令牌",
+      "invalid_spt": "SPT格式无效。SPT应以「SPT_」开头",
+      "unknown": "发生未知错误"
+    },
+    "abort": {
+      "already_configured": "该SPT已配置",
+      "reauth_successful": "重新认证成功"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "配置 WxPusher 极简推送",
+        "description": "更新您的 WxPusher 配置。\n\n[获取SPT二维码]({spt_url})",
+        "data": {
+          "spt": "SPT 令牌",
+          "name": "名称"
+        },
+        "data_description": {
+          "spt": "您的极简推送令牌，以「SPT_」开头",
+          "name": "为此推送通知服务设置一个唯一名称"
+        }
+      }
+    },
+    "error": {
+      "no_spt": "请输入您的SPT令牌",
+      "invalid_spt": "SPT格式无效。SPT应以「SPT_」开头"
+    }
+  },
+  "entity": {
+    "notify": {
+      "wxpusher_simple": {
+        "name": "WxPusher 极简推送"
+      }
+    }
+  },
+  "services": {
+    "send_message": {
+      "name": "发送消息",
+      "description": "通过 WxPusher 发送通知消息。",
+      "fields": {
+        "message": {
+          "name": "消息",
+          "description": "要发送的消息内容。"
+        },
+        "title": {
+          "name": "标题",
+          "description": "消息的标题/摘要（最多20个字符）。"
+        },
+        "data": {
+          "name": "数据",
+          "description": "消息的附加数据。"
+        }
+      }
+    }
+  }
+}

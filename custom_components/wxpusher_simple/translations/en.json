@@ -1,0 +1,93 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "WxPusher Simple Push",
+        "description": "Enter your SPT (Simple Push Token) to enable message notifications.\n\nThere are 2 ways to obtain SPT:\n1. Open WxPusher App, go to \"Me\" - \"Get SPT\"\n2. Scan the QR code below to obtain your SPT\n\n[Get SPT QR Code]({spt_url})",
+        "data": {
+          "spt": "SPT Token",
+          "name": "Name"
+        },
+        "data_description": {
+          "spt": "Your Simple Push Token, starts with 'SPT_'",
+          "name": "A unique name for this push notification service"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Re-authenticate WxPusher",
+        "description": "Your SPT token needs to be updated. Please enter a new SPT token.\n\n[Get SPT QR Code]({spt_url})",
+        "data": {
+          "spt": "SPT Token"
+        }
+      },
+      "init": {
+        "title": "Configure WxPusher Simple Push",
+        "description": "Update your WxPusher configuration.\n\n[Get SPT QR Code]({spt_url})",
+        "data": {
+          "spt": "SPT Token",
+          "name": "Name"
+        },
+        "data_description": {
+          "spt": "Your Simple Push Token, starts with 'SPT_'",
+          "name": "A unique name for this push notification service"
+        }
+      }
+    },
+    "error": {
+      "no_spt": "Please enter your SPT token",
+      "invalid_spt": "Invalid SPT format. SPT should start with 'SPT_'",
+      "unknown": "Unexpected error occurred"
+    },
+    "abort": {
+      "already_configured": "This SPT is already configured",
+      "reauth_successful": "Re-authentication was successful"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Configure WxPusher Simple Push",
+        "description": "Update your WxPusher configuration.\n\n[Get SPT QR Code]({spt_url})",
+        "data": {
+          "spt": "SPT Token",
+          "name": "Name"
+        },
+        "data_description": {
+          "spt": "Your Simple Push Token, starts with 'SPT_'",
+          "name": "A unique name for this push notification service"
+        }
+      }
+    },
+    "error": {
+      "no_spt": "Please enter your SPT token",
+      "invalid_spt": "Invalid SPT format. SPT should start with 'SPT_'"
+    }
+  },
+  "entity": {
+    "notify": {
+      "wxpusher_simple": {
+        "name": "WxPusher Simple Push"
+      }
+    }
+  },
+  "services": {
+    "send_message": {
+      "name": "Send message",
+      "description": "Send a notification message via WxPusher.",
+      "fields": {
+        "message": {
+          "name": "Message",
+          "description": "The message content to send."
+        },
+        "title": {
+          "name": "Title",
+          "description": "The title/summary of the message (max 20 characters)."
+        },
+        "data": {
+          "name": "Data",
+          "description": "Additional data for the message."
+        }
+      }
+    }
+  }
+}
